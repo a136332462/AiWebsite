@@ -11,7 +11,7 @@
 
 > AiWebsite.run は、今の作業に合う AI ウェブサイトを一か所で見つけ、比べ、選びやすくするためのディレクトリです。
 
-![AiWebsite.run Preview](./public/og_ja.png)
+![AiWebsite.run Preview](https://www.aiwebsite.run/og_ja.png)
 
 AiWebsite.run は、役立つ AI ウェブサイトをより早く見つけたいユーザーと、自社プロダクトを適切な相手に見つけてもらいたい創業者のために作られた、多言語対応の AI ウェブサイトディレクトリです。
 

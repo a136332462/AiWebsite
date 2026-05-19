@@ -11,7 +11,7 @@
 
 > AiWebsite.run —— 帮你在一个地方找到、比较并发现真正适合当前任务的 AI 网站。
 
-![AiWebsite.run 预览图](./public/og_zh.png)
+![AiWebsite.run 预览图](https://www.aiwebsite.run/og_zh.png)
 
 AiWebsite.run 是一个面向全球用户的多语言 AI 网站导航与发现平台，核心目标不是简单“多收录一些 AI 工具”，而是让用户在真正要解决问题的时候，更快找到合适的网站；也让 AI 产品创始人出现在更接近真实需求的搜索入口里。
 

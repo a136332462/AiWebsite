@@ -11,7 +11,7 @@
 
 > AiWebsite.run helps people find, compare, and discover the right AI websites for real tasks.
 
-![AiWebsite.run Preview](./public/og.png)
+![AiWebsite.run Preview](https://www.aiwebsite.run/og.png)
 
 AiWebsite.run is a multilingual AI website directory built for people who want to find useful AI websites faster and for founders who want their products discovered by the right audience. Instead of forcing visitors to search through scattered blog posts, low-quality listicles, and outdated comparisons, AiWebsite.run organizes AI websites into focused landing pages that are easier to browse, compare, and revisit.
 
